@@ -1,0 +1,5 @@
+username,password,role
+user1,1234,citizen
+admin,admin,officer
+user2,abcd,citizen
+user3,pass,citizen
